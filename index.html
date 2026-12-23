@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Moonvit AI Avatar Studio — MVP концепт от SyNNdicate</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="topbar">
+      <div class="brand-mark">
+        <div class="brand-logo">m</div>
+        <div>
+          <div class="brand-title">Moonvit × SyNNdicate AI Avatar Studio</div>
+          <div class="brand-sub">Готовый MVP-прототип: ИИ-аватар + конвейер трендовых роликов (9:16) для жевательных витаминов</div>
+        </div>
+      </div>
+      <div class="topbar-badges">
+        <span class="pill">Character Lock • Anti-AI-Plastic</span>
+        <span class="pill amber">WB • Ozon • Золотое Яблоко</span>
+        <span class="pill emerald">Готово к запуску за 7 дней</span>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div>
+        <span class="pill">Персональный MVP для бренда Moonvit</span>
+        <h1>Кастомный <span class="gradient-text">ИИ-аватар и фабрика трендовых роликов</span> для жевательных витаминов</h1>
+        <p>
+          Мы уже собрали стартовый концепт в фирменной фиолетово-лавандовой палитре Moonvit: фотореалистичный образ амбассадора (без эффекта «нейросетевого пластика»), космический 3D-макро стиль баночек и 5 готовых раскадровок под реальную линейку (5-HTP для сна, Коллаген, Креатин, Магний B6 и бренд-ролик).
+        </p>
+        <div class="hero-metrics">
+          <div class="metric-box">
+            <div class="metric-val">15–30</div>
+            <div class="metric-lbl">трендовых роликов / мес</div>
+          </div>
+          <div class="metric-box">
+            <div class="metric-val">100%</div>
+            <div class="metric-lbl">единое лицо и голос</div>
+          </div>
+          <div class="metric-box">
+            <div class="metric-val">до 4x</div>
+            <div class="metric-lbl">дешевле съёмок с блогером</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-preview">
+        <img src="./assets/product-cosmic.jpg" alt="Moonvit Cosmic Product Macro" />
+        <div class="hero-preview-caption">
+          <span><strong>Космическая эстетика Moonvit</strong> • 3D-макро + AI-амбассадор</span>
+          <span class="pill amber">MVP Demo</span>
+        </div>
+      </div>
+    </section>
+
+    <nav class="tabs" role="tablist">
+      <button class="tab-btn active" data-tab="avatar">1. ИИ-Аватар (Character Bible)</button>
+      <button class="tab-btn" data-tab="simulator">2. Симулятор роликов 9:16 (5 SKU)</button>
+      <button class="tab-btn" data-tab="matrix">3. Конвейер трендов на месяц</button>
+      <button class="tab-btn" data-tab="pipeline">4. Пайплайн и экономика</button>
+      <button class="tab-btn" data-tab="cases">5. Кейсы и старт за 7 дней</button>
+    </nav>
+
+    <!-- TAB 1: AVATAR -->
+    <section id="tab-avatar" class="tab-panel active">
+      <div class="avatar-layout">
+        <div>
+          <div class="avatar-stage">
+            <img id="avatarMainImg" src="./assets/avatar-hero.jpg" alt="Moonvit AI Avatar" />
+          </div>
+          <div id="frameSwitcher" class="frame-switcher"></div>
+        </div>
+        <div class="card">
+          <span id="frameBadge" class="pill amber">Hero Ambassador</span>
+          <h2 id="frameTitle" style="margin: 12px 0 8px; font-size: 22px;"></h2>
+          <p id="frameSubtitle" style="color: var(--text-muted); font-size: 14px;"></p>
+          <ul id="frameSpecs" class="spec-list"></ul>
+          <div style="padding: 14px; border-radius: 14px; background: rgba(124, 58, 237, 0.14); border: 1px solid var(--border-strong); font-size: 13px;">
+            <strong>Почему не выглядит как «дешёвая нейросеть»:</strong><br />
+            Вместо шаблонных веб-аватаров мы используем связку <em>Character Lock + Higgsfield AI / собственная GPU-студия (L40S) + живой Lip-Sync + цветокор и плёночное зерно</em>. В кадре остаётся микротекстура кожи, естественные микродвижения, живой свет и точное совпадение оригинальной этикетки Moonvit (подставляем ваши реальные фото баночек).
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: REELS SIMULATOR -->
+    <section id="tab-simulator" class="tab-panel">
+      <div id="reelSelector" class="reel-selector"></div>
+      <div class="simulator-grid">
+        <div>
+          <div class="phone-frame">
+            <img id="phoneBg" class="phone-bg" src="./assets/avatar-hero.jpg" alt="Reel preview" />
+            <div class="phone-overlay">
+              <div>
+                <div class="phone-top">
+                  <span id="phoneSkuBadge" class="pill" style="padding: 4px 10px; font-size: 11px;">Moonvit</span>
+                  <span id="phoneTimeBadge" class="pill amber" style="padding: 4px 9px; font-size: 11px;">0:00</span>
+                </div>
+                <div id="phoneProgress" class="phone-progress"></div>
+              </div>
+              <div>
+                <div id="phoneSubtitle" class="phone-subtitle"></div>
+                <div class="phone-controls">
+                  <button id="playReelBtn" class="btn small" style="flex: 1;">▶ Проиграть раскадровку</button>
+                  <button id="nextBeatBtn" class="btn secondary small">След. сцена →</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; flex-wrap: wrap;">
+            <div>
+              <span id="reelFormatBadge" class="pill"></span>
+              <span id="reelMetricBadge" class="pill emerald" style="margin-left: 6px;"></span>
+              <h2 id="reelTitle" style="margin-top: 10px; font-size: 21px;"></h2>
+              <p id="reelFlavor" style="color: var(--text-muted); font-size: 13px; margin-top: 4px;"></p>
+            </div>
+            <button id="copyScriptBtn" class="btn secondary small">Скопировать сценарий</button>
+          </div>
+
+          <div id="beatsList" class="beats-list"></div>
+
+          <div style="margin-top: 14px;">
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+              <strong style="font-size: 13px; color: var(--lavender);">Промпт для видеогенерации (Character Lock):</strong>
+              <button id="copyPromptBtn" class="btn secondary small">Копировать промпт</button>
+            </div>
+            <div id="reelPrompt" class="prompt-box"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: CONTENT MATRIX -->
+    <section id="tab-matrix" class="tab-panel">
+      <div class="card">
+        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 14px;">
+          <div>
+            <h2 style="font-size: 21px;">Матрица трендовых роликов на месяц</h2>
+            <p style="color: var(--text-muted); font-size: 13.5px;">Комбинация виральных хуков, разбора возражений, ASMR-эстетики и продуктовых акцентов по всей линейке Moonvit.</p>
+          </div>
+          <span class="pill amber">Python-движок генерации в /pipeline</span>
+        </div>
+        <div id="matrixFilters" class="filter-row"></div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Период</th>
+                <th>Линейка Moonvit</th>
+                <th>Формат</th>
+                <th>Идея ролика / Хук</th>
+                <th>Цель</th>
+              </tr>
+            </thead>
+            <tbody id="matrixBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: PIPELINE & CALCULATOR -->
+    <section id="tab-pipeline" class="tab-panel">
+      <div class="grid-2">
+        <div class="card">
+          <span class="pill">Калькулятор продакшена</span>
+          <h2 style="margin: 10px 0 6px; font-size: 21px;">Экономика: Живые съёмки vs ИИ-Аватар Moonvit</h2>
+          <p style="color: var(--text-muted); font-size: 13.5px;">Выберите объём роликов в месяц, чтобы сравнить бюджет и скорость выхода на тренды:</p>
+
+          <div style="margin-top: 16px;">
+            <div style="display: flex; justify-content: space-between; font-weight: 700;">
+              <span>Объём роликов в месяц:</span>
+              <span id="calcCountLabel" style="color: var(--amber);">20 роликов</span>
+            </div>
+            <input id="calcRange" class="calc-range" type="range" min="10" max="40" step="5" value="20" />
+          </div>
+
+          <div class="compare-box">
+            <div class="compare-card">
+              <div style="font-size: 12px; color: var(--text-muted);">Классический продакшен (студия + блогер)</div>
+              <div id="classicCost" class="big-num" style="color: #fda4af;">300 000 ₽</div>
+              <div style="font-size: 12px; color: var(--text-muted);">Цикл запуска тренда: 7–14 дней (съёмка, свет, правки)</div>
+            </div>
+            <div class="compare-card highlight">
+              <div style="font-size: 12px; color: #6ee7b7;">ИИ-Аватар Moonvit (SyNNdicate)</div>
+              <div id="aiCost" class="big-num" style="color: #6ee7b7;">80 000 ₽</div>
+              <div id="aiPerVideo" style="font-size: 12px; color: var(--lavender);">4 000 ₽ / готовый ролик • Выход тренда за 24 часа</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <span class="pill amber">Технический стек продакшена</span>
+          <h2 style="margin: 10px 0 12px; font-size: 21px;">Как мы делаем качество без «нейро-кринжа»</h2>
+          <ul class="spec-list">
+            <li><span class="spec-dot"></span><div><strong>Character Lock:</strong> фиксируем внешность амбассадора и прогоняем через нашу GPU-студию + Higgsfield AI для стабильности лица в любом ракурсе.</div></li>
+            <li><span class="spec-dot"></span><div><strong>Реальные баночки Moonvit:</strong> интегрируем оригинальные фото/3D-рендеры ваших этикеток без искажения текста и шрифтов.</div></li>
+            <li><span class="spec-dot"></span><div><strong>Живой голос и Lip-Sync:</strong> нативная русская озвучка с правильными ударениями («5-HTP», «коллаген», «Moonvit») и сведением звука по стандарту -14 LUFS.</div></li>
+            <li><span class="spec-dot"></span><div><strong>Автоматизация сценариев:</strong> в репозитории уже лежит готовый Python-генератор <code>pipeline/trend_script_engine.py</code> (JSON-раскадровки + субтитры <code>.srt</code>).</div></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 5: CASES & ROADMAP -->
+    <section id="tab-cases" class="tab-panel">
+      <div class="grid-2" style="margin-bottom: 20px;">
+        <div class="card">
+          <span class="pill emerald">План запуска за 7 дней</span>
+          <h2 style="margin: 10px 0 14px; font-size: 21px;">Как стартуем сразу после утверждения</h2>
+          <div id="roadmapList" class="beats-list"></div>
+        </div>
+        <div class="card">
+          <span class="pill">Видеокейсы SyNNdicate</span>
+          <h2 style="margin: 10px 0 14px; font-size: 21px;">Реальные работы нашей AI-студии</h2>
+          <div id="casesList" class="beats-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div>Собрано командой <strong>SyNNdicate AI Studio</strong> (Лауреат Премии креативных индустрий 2026) специально для <strong>Moonvit</strong>.</div>
+      <div>
+        <a href="https://synndicate.ru/video/" target="_blank" rel="noopener">Видеовитрина</a> ·
+        <a href="https://github.com/Dengel88/kwork-moonvit-avatar" target="_blank" rel="noopener">GitHub + Python-пайплайн</a>
+      </div>
+    </footer>
+  </div>
+
+  <script src="./data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
